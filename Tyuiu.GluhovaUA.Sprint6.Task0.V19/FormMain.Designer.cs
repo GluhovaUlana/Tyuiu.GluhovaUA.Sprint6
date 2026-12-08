@@ -127,7 +127,7 @@
             groupBoxResult_GUA.Controls.Add(textBoxResult_GUA);
             groupBoxResult_GUA.Location = new Point(6, 22);
             groupBoxResult_GUA.Name = "groupBoxResult_GUA";
-            groupBoxResult_GUA.Size = new Size(412, 70);
+            groupBoxResult_GUA.Size = new Size(412, 78);
             groupBoxResult_GUA.TabIndex = 4;
             groupBoxResult_GUA.TabStop = false;
             groupBoxResult_GUA.Text = "Результат:";
